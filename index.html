@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kenzo Shop - Vitrine Élégante</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header Sticky avec Glassmorphism -->
+    <header class="header">
+        <div class="header-content">
+            <div class="logo">
+                <h1>✨ KENZO SHOP</h1>
+            </div>
+            <nav class="nav-menu">
+                <a href="#home" class="nav-link">Accueil</a>
+                <a href="#gallery" class="nav-link">Galerie</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+            <button class="menu-toggle">☰</button>
+        </div>
+    </header>
+
+    <!-- Section Hero -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h2 class="hero-title" data-scroll>Élégance & Prestige</h2>
+            <p class="hero-subtitle" data-scroll>Découvrez notre collection exclusive de produits premium</p>
+            <button class="cta-button" data-scroll>
+                <span>Explorer la Galerie</span>
+                <span class="glow"></span>
+            </button>
+        </div>
+        <div class="hero-image" style="background: url('img/photo_1_2026-02-26_19-33-39.jpg'); background-size: cover; background-position: center;"></div>
+    </section>
+
+    <!-- Galerie Photo -->
+    <section id="gallery" class="gallery">
+        <div class="gallery-header" data-scroll>
+            <h2>Notre Collection</h2>
+            <p>Sélection des produits les plus raffinés</p>
+        </div>
+
+        <div class="gallery-grid">
+            <!-- Les images seront générées par JavaScript -->
+        </div>
+    </section>
+
+    <!-- Lightbox Modal -->
+    <div id="lightbox-modal" class="lightbox-modal">
+        <div class="lightbox-content">
+            <button class="lightbox-close">&times;</button>
+            <img id="lightbox-image" src="" alt="Product">
+            <div class="lightbox-nav">
+                <button class="lightbox-prev">❮</button>
+                <button class="lightbox-next">❯</button>
+            </div>
+            <p id="lightbox-counter"></p>
+        </div>
+    </div>
+
+    <!-- Section Contact -->
+    <section id="contact" class="contact">
+        <div class="contact-container" data-scroll>
+            <h2>Restons en Contact</h2>
+            <form class="contact-form">
+                <div class="form-group">
+                    <input type="text" placeholder="Votre nom" required>
+                    <div class="form-line"></div>
+                </div>
+                <div class="form-group">
+                    <input type="email" placeholder="Votre email" required>
+                    <div class="form-line"></div>
+                </div>
+                <div class="form-group">
+                    <textarea placeholder="Votre message" rows="5" required></textarea>
+                    <div class="form-line"></div>
+                </div>
+                <button type="submit" class="submit-btn">Envoyer</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="social-links">
+                <a href="#" class="social-icon">Instagram</a>
+                <a href="#" class="social-icon">Facebook</a>
+                <a href="#" class="social-icon">Twitter</a>
+                <a href="#" class="social-icon">LinkedIn</a>
+            </div>
+            <p>&copy; 2026 Kenzo Shop. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
